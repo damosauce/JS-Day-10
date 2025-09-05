@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Error Handling</title>
+</head>
+<body>
+    <h2>JS Error Handling</h2>
+    <p>We are going to use try and catch block</p>
+    <p id="error_message"></p>
+    <script>
+        try{
+            addalert("welcome guest")
+        }
+        catch(err){
+            document.getElementById("error_message").innerHTML= err.message
+        }
+    </script>
+</body>
+</html>
